@@ -1,0 +1,985 @@
+[
+  {
+    "id": "beef-radish-soup",
+    "name": "소고기 뭇국",
+    "category": "국·탕",
+    "emoji": "🍲",
+    "cookTime": 30,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "달큼한 무와 부드러운 국거리 소고기를 푹 끓인 자인이 기본 국",
+    "ingredients": [
+      { "name": "국거리 소고기", "amount": "200g", "note": "핏물 제거 후 1~1.5cm 썰기" },
+      { "name": "무", "amount": "250g", "note": "얇게 나박썰기" },
+      { "name": "물", "amount": "1,100ml", "note": "육수용" },
+      { "name": "코인육수", "amount": "1알", "note": "저염 멸치·채수" },
+      { "name": "참기름", "amount": "10g (1T)", "note": "볶기용" },
+      { "name": "국간장", "amount": "22g (1.5T)", "note": "간 맞추기" },
+      { "name": "다진 마늘", "amount": "7g (0.5T)", "note": "마무리 향" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "2분", "instruction": "냄비에 참기름 10g(1T)을 두르고 1~1.5cm로 썬 소고기 200g을 겉면이 익을 때까지 볶는다." },
+      { "heat": "중불", "time": "2분", "instruction": "나박썰기한 무 250g을 넣고 가장자리가 투명해지도록 함께 볶는다." },
+      { "heat": "강불", "time": "3분", "instruction": "물 1,100ml와 코인육수 1알을 넣고 강불로 끓여 올라오는 거품을 꼼꼼히 걷어낸다." },
+      { "heat": "중약불", "time": "20분", "instruction": "불을 중약불로 줄이고 뚜껑을 비스듬히 덮어 고기와 무가 부드러워질 때까지 푹 끓인다." },
+      { "heat": "약불", "time": "3분", "instruction": "다진 마늘 7g(0.5T)과 국간장 22g(1.5T)을 넣고 3분 더 끓인 뒤 불을 끈다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (냉장 2팩 + 냉동 2팩) · 진밥 90~110g에 말거나 곁들여 급여",
+      "solhee": "450g (1~2회 서브용 · 취향에 따라 후추·대파·국간장 소량 추가)"
+    },
+    "storage": {
+      "fridge": "밀폐용기 최대 72시간 (3일)",
+      "freezer": "냉동 가능 · 120g 소분 후 최대 2주 이내 소비 (재냉동 금지)",
+      "reheat": "전날 밤 냉장 자연해동 → 뚜껑 살짝 열어 전자레인지 1분 30초~2분 (중심부 75℃ 이상 김 확인 후 식혀 급여)"
+    },
+    "safetyCheckpoints": [
+      "고기와 무는 25개월 자인이가 씹기 편하도록 1~1.5cm 이하로 작고 얇게 썬다.",
+      "급속 식힘 시 찬물 중탕 또는 얕은 용기에 펼쳐 1~2시간 이내 식힌 뒤 소분·라벨링한다.",
+      "뜨거운 국물은 반드시 손등이나 혀끝으로 온도를 확인한 뒤 급여한다."
+    ]
+  },
+  {
+    "id": "beef-mushroom-rice-sauce",
+    "name": "소고기 버섯덮밥 소스",
+    "category": "덮밥·카레",
+    "emoji": "🍄",
+    "cookTime": 15,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "고소한 다진 소고기와 표고·새송이버섯을 걸쭉하게 볶아 끓인 만능 덮밥 소스",
+    "ingredients": [
+      { "name": "다진 소고기", "amount": "200g", "note": "키친타월로 핏물 제거" },
+      { "name": "양파", "amount": "100g", "note": "1cm 이하 다지기" },
+      { "name": "표고·새송이버섯", "amount": "80g", "note": "1cm 이하 깍둑썰기" },
+      { "name": "냉동 다진 채소", "amount": "60g", "note": "당근 등 다진 믹스" },
+      { "name": "물", "amount": "250ml", "note": "소스 베이스" },
+      { "name": "식용유", "amount": "5g (1t)", "note": "볶기용" },
+      { "name": "진간장", "amount": "22g (1.5T)", "note": "기본 간" },
+      { "name": "올리고당", "amount": "8g (0.5T)", "note": "은은한 단맛" },
+      { "name": "참치액", "amount": "3g (0.5t)", "note": "감칠맛" },
+      { "name": "전분물", "amount": "감자전분 10g + 물 30ml", "note": "잘 풀어 사용" },
+      { "name": "참기름", "amount": "5g (0.5T)", "note": "마무리 향" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "2분", "instruction": "팬에 식용유 5g(1t)을 두르고 다진 소고기 200g을 고슬고슬하게 볶는다." },
+      { "heat": "중불", "time": "3분", "instruction": "다진 양파 100g, 버섯 80g, 냉동 다진 채소 60g을 넣고 채소가 숨이 죽을 때까지 볶는다." },
+      { "heat": "중불", "time": "5분", "instruction": "물 250ml, 진간장 22g(1.5T), 올리고당 8g(0.5T), 참치액 3g(0.5t)을 넣고 5분간 끓인다." },
+      { "heat": "약불", "time": "1분", "instruction": "약불로 줄이고 잘 저은 전분물(감자전분 10g+물 30ml)을 천천히 둘러 저으며 농도를 맞춘다." },
+      { "heat": "불 끔", "time": "마무리", "instruction": "불을 끄고 참기름 5g을 둘러 가볍게 섞어 완성한다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (냉장 2팩 + 냉동 2팩) · 진밥 90~110g 위에 올려 급여",
+      "solhee": "200~250g (따뜻한 밥 + 계란후라이·김가루 추가 추천)"
+    },
+    "storage": {
+      "fridge": "밀폐용기 최대 72시간 (3일)",
+      "freezer": "냉동 가능 · 120g 소분 후 최대 2주 이내 소비 (재냉동 금지)",
+      "reheat": "전날 밤 냉장 자연해동 → 뚜껑 살짝 열어 전자레인지 1분 30초~2분 (중간에 1회 저어 중심부 75℃ 이상 가열)"
+    },
+    "safetyCheckpoints": [
+      "버섯은 질겨지지 않도록 반드시 1cm 이하로 잘게 썰고 충분히 익힌다.",
+      "전분 농도가 너무 되면 식으면서 떡질 수 있으니 촉촉하고 부드러운 상태로 마무리한다.",
+      "보관 전 얕은 용기에 담아 1~2시간 이내 식힌 뒤 마스킹테이프에 메뉴명과 날짜를 적는다."
+    ]
+  },
+  {
+    "id": "pan-salmon-potato",
+    "name": "팬 연어 감자구이",
+    "category": "집어먹는 반찬",
+    "emoji": "🐟",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "전자레인지 찐 감자와 버터로 고소하게 구운 순살 연어 반찬",
+    "ingredients": [
+      { "name": "순살 연어 필렛", "amount": "200g", "note": "물기 제거 후 소금 1꼬집 밑간" },
+      { "name": "감자", "amount": "150g", "note": "1cm 깍둑썰기" },
+      { "name": "물", "amount": "2T (30ml)", "note": "전자레인지 찜기용" },
+      { "name": "식용유", "amount": "10g (2t)", "note": "팬 굽기용" },
+      { "name": "버터", "amount": "5g", "note": "감자 풍미용" }
+    ],
+    "steps": [
+      { "heat": "전자레인지", "time": "4분", "instruction": "1cm 깍둑썰기한 감자 150g과 물 2T를 전자레인지 찜기에 담아 4분간 쪄낸다." },
+      { "heat": "중약불", "time": "3분", "instruction": "식용유 10g을 두른 팬에 밑간한 연어 필렛 200g을 올리고 앞면을 2.5~3분 굽는다." },
+      { "heat": "중약불", "time": "3분", "instruction": "연어를 뒤집어 뒷면도 2.5~3분 속까지 완전히 익도록 굽는다." },
+      { "heat": "약불", "time": "2분", "instruction": "찐 감자와 버터 5g을 팬 한쪽에 넣고 노릇하게 2분간 함께 굴려 굽는다." },
+      { "heat": "불 끔", "time": "식힘·검수", "instruction": "충분히 식힌 뒤 연어 살을 한 덩이씩 결대로 가르며 손끝으로 잔가시를 전수 확인한다." }
+    ],
+    "portions": {
+      "jain": "연어+감자 합쳐 40~60g (2~3회분 냉장 소분)",
+      "solhee": "남은 연어·감자 샐러드 또는 밥반찬 곁들임"
+    },
+    "storage": {
+      "fridge": "생선류 냉장 48시간 이내 필수 소진",
+      "freezer": "냉동 불가 (식감·수분 저하 및 안전상 48시간 내 냉장 소진)",
+      "reheat": "먹을 만큼만 덜어 뚜껑 살짝 열어 전자레인지 30~50초 가열 (중심부 따뜻하게 확인 후 식힘)"
+    },
+    "safetyCheckpoints": [
+      "뼈 없는 손질 연어라도 반드시 식힌 뒤 손끝으로 전수 잔가시 확인 후 급여한다.",
+      "생선류는 일반 반찬과 달리 조리 후 48시간 이내에만 섭취한다.",
+      "감자는 1cm 깍둑 크기로 썰어 자인이가 손으로 집어먹거나 포크로 찍기 좋게 만든다."
+    ]
+  },
+  {
+    "id": "chicken-broccoli-porridge",
+    "name": "닭안심 브로콜리죽",
+    "category": "아침 죽",
+    "emoji": "🥣",
+    "cookTime": 30,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "담백한 닭안심과 부드러운 브로콜리가 어우러진 든든한 아침 죽 (보유분)",
+    "ingredients": [
+      { "name": "닭안심", "amount": "200g", "note": "힘줄 제거 후 잘게 다지기" },
+      { "name": "브로콜리", "amount": "60g", "note": "꽃봉오리 데쳐서 잘게 다지기" },
+      { "name": "불린 쌀", "amount": "150g", "note": "30분 이상 불린 쌀" },
+      { "name": "물", "amount": "900ml", "note": "닭 육수 겸용" }
+    ],
+    "steps": [
+      { "heat": "강불", "time": "5분", "instruction": "냄비에 물 900ml와 닭안심 200g을 넣고 끓여 거품을 걷는다." },
+      { "heat": "중불", "time": "10분", "instruction": "닭안심이 속까지 익으면 건져 식혀 결대로 잘게 다진다." },
+      { "heat": "중약불", "time": "12분", "instruction": "불린 쌀 150g과 다진 닭안심을 육수에 넣고 바닥이 눌어붙지 않게 저어가며 끓인다." },
+      { "heat": "약불", "time": "3분", "instruction": "데쳐서 잘게 다진 브로콜리 60g을 넣고 3분 더 끓여 부드럽게 마무리한다." }
+    ],
+    "portions": {
+      "jain": "180g × 6팩 (냉장 2팩 + 냉동 4팩) · 아침 1끼 160~180g 급여",
+      "solhee": "필요 시 아기 덜어낸 뒤 소금·참기름·김가루 추가"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간 (3일)",
+      "freezer": "냉동 가능 · 180g 소분 후 최대 2주 이내 소비 (재냉동 금지)",
+      "reheat": "전날 밤 냉장 자연해동 → 뚜껑 살짝 열어 전자레인지 1분 30초~2분 (중간 1회 저어 중심부 75℃ 이상 확인)"
+    },
+    "safetyCheckpoints": [
+      "닭안심 힘줄을 미리 제거하고 잘게 다져 목 넘김이 부드럽게 한다.",
+      "전자레인지 해동 후 윗면과 바닥 온도 차가 크므로 반드시 고루 저어 식힌 뒤 급여한다."
+    ]
+  },
+  {
+    "id": "egg-zucchini-porridge",
+    "name": "계란 애호박죽",
+    "category": "아침 죽",
+    "emoji": "🥚",
+    "cookTime": 20,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "부드러운 달걀 풀기와 달큰한 애호박으로 빠르게 끓이는 아침 죽",
+    "ingredients": [
+      { "name": "불린 쌀", "amount": "120g", "note": "30분 이상 불림" },
+      { "name": "애호박", "amount": "80g", "note": "0.5cm 이하 다지기" },
+      { "name": "계란", "amount": "2개", "note": "곱게 풀어 준비" },
+      { "name": "물 또는 채수", "amount": "800ml", "note": "죽 끓이기용" },
+      { "name": "참기름", "amount": "5g (0.5T)", "note": "마무리 향" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "2분", "instruction": "냄비에 참기름 반만 두르고 애호박과 불린 쌀을 가볍게 볶는다." },
+      { "heat": "중약불", "time": "15분", "instruction": "물 800ml를 붓고 쌀알이 퍼질 때까지 저으며 끓인다." },
+      { "heat": "약불", "time": "3분", "instruction": "푼 계란을 빙 둘러 넣고 완전히 익도록 저어 마무리한다." }
+    ],
+    "portions": {
+      "jain": "160~180g × 3~4팩 (아침 1끼)",
+      "solhee": "잔여분에 국간장 0.5T·김가루 곁들임"
+    },
+    "storage": {
+      "fridge": "계란류 냉장 48시간 이내 소비",
+      "freezer": "냉동 비권장 (계란 식감 분리 · 냉장 소진)",
+      "reheat": "전자레인지 1분 30초 (중심부 75℃ 이상 확인 후 식힘)"
+    },
+    "safetyCheckpoints": [
+      "계란은 반숙 없이 완전히 익도록 3분 이상 저어 끓인다.",
+      "계란류 포함 메뉴는 48시간 이내 냉장 소진한다."
+    ]
+  },
+  {
+    "id": "beef-sweet-pumpkin-porridge",
+    "name": "소고기 단호박죽",
+    "category": "아침 죽",
+    "emoji": "🎃",
+    "cookTime": 30,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "달달한 단호박과 철분 가득 다진 소고기가 든 인기 아침 죽",
+    "ingredients": [
+      { "name": "다진 소고기", "amount": "150g", "note": "핏물 제거" },
+      { "name": "단호박", "amount": "200g", "note": "씨·껍질 제거 후 찜" },
+      { "name": "불린 쌀", "amount": "150g", "note": "30분 이상 불림" },
+      { "name": "물", "amount": "900ml", "note": "죽 끓이기용" },
+      { "name": "참기름", "amount": "5g (0.5T)", "note": "볶기용" }
+    ],
+    "steps": [
+      { "heat": "전자레인지", "time": "5분", "instruction": "단호박 200g을 전자레인지 찜기로 5분 쪄서 포크로 곱게 으깬다." },
+      { "heat": "중불", "time": "3분", "instruction": "참기름에 다진 소고기와 불린 쌀을 볶는다." },
+      { "heat": "중약불", "time": "20분", "instruction": "물 900ml를 넣고 저으며 끓이다가 으깬 단호박을 넣고 5분 더 끓인다." }
+    ],
+    "portions": {
+      "jain": "180g × 5~6팩 (냉장 2 + 냉동 3~4팩)",
+      "solhee": "남은 죽에 우유 소량·소금 살짝 넣어 수프처럼 활용"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분 (중간 1회 젓기)"
+    },
+    "safetyCheckpoints": [
+      "단호박 껍질의 딱딱한 부분은 완전히 제거한 뒤 으깬다.",
+      "걸쭉해서 뭉치기 쉬우므로 재가열 시 물 1~2T를 보충해 저어준다."
+    ]
+  },
+  {
+    "id": "chicken-carrot-porridge",
+    "name": "닭고기 당근죽",
+    "category": "아침 죽",
+    "emoji": "🥕",
+    "cookTime": 30,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "부드러운 닭안심과 달콤한 다진 당근으로 색감까지 예쁜 아침 죽",
+    "ingredients": [
+      { "name": "닭안심", "amount": "180g", "note": "힘줄 제거 후 다지기" },
+      { "name": "당근", "amount": "60g", "note": "잘게 다지기" },
+      { "name": "양파", "amount": "40g", "note": "잘게 다지기" },
+      { "name": "불린 쌀", "amount": "150g", "note": "30분 이상 불림" },
+      { "name": "물", "amount": "900ml", "note": "육수용" }
+    ],
+    "steps": [
+      { "heat": "강불", "time": "5분", "instruction": "닭안심을 물 900ml에 삶아 거품을 걷어낸다." },
+      { "heat": "중불", "time": "10분", "instruction": "익은 닭안심을 잘게 다지고 당근·양파·불린 쌀을 육수에 넣는다." },
+      { "heat": "중약불", "time": "15분", "instruction": "쌀과 당근이 부드러워질 때까지 저어가며 끓인다." }
+    ],
+    "portions": {
+      "jain": "180g × 5~6팩",
+      "solhee": "잔여분에 소금·후추·김가루 추가"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "당근은 단단하지 않게 푹 익혀 손가락으로 쉽게 으깨지는지 확인한다.",
+      "닭안심 힘줄을 빠짐없이 제거한다."
+    ]
+  },
+  {
+    "id": "beef-seaweed-porridge",
+    "name": "소고기 미역죽",
+    "category": "아침 죽",
+    "emoji": "🌿",
+    "cookTime": 25,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "고소한 참기름 소고기 미역국 베이스로 끓여 소화 잘되는 아침 죽",
+    "ingredients": [
+      { "name": "다진 소고기", "amount": "150g", "note": "핏물 제거" },
+      { "name": "불린 미역", "amount": "80g", "note": "0.5cm 이하 잘게 다짐" },
+      { "name": "불린 쌀", "amount": "150g", "note": "30분 이상 불림" },
+      { "name": "물", "amount": "950ml", "note": "죽 끓이기용" },
+      { "name": "참기름", "amount": "10g (1T)", "note": "볶기용" },
+      { "name": "국간장", "amount": "7g (0.5T)", "note": "순한 간" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "3분", "instruction": "참기름에 다진 소고기와 잘게 썬 미역을 달달 볶는다." },
+      { "heat": "중약불", "time": "20분", "instruction": "불린 쌀과 물 950ml를 붓고 뭉근하게 저으며 끓인다." },
+      { "heat": "약불", "time": "2분", "instruction": "국간장 0.5T로 은은하게 간을 맞춰 마무리한다." }
+    ],
+    "portions": {
+      "jain": "180g × 5~6팩",
+      "solhee": "국간장 약간 추가해 1그릇 서브"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "미역이 길면 입천장에 붙기 쉬우므로 반드시 0.5cm 이하로 잘게 다진다.",
+      "냉동 후 해동 시 묽어지면 잘 저어 농도를 맞춘다."
+    ]
+  },
+  {
+    "id": "whitefish-tofu-porridge",
+    "name": "흰살생선 두부죽",
+    "category": "아침 죽",
+    "emoji": "🍚",
+    "cookTime": 25,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "대구·동태 등 순살 흰살생선과 부드러운 두부를 넣어 속 편한 죽",
+    "ingredients": [
+      { "name": "순살 흰살생선(대구 등)", "amount": "120g", "note": "데친 뒤 가시 전수 확인" },
+      { "name": "부침/찌개용 두부", "amount": "100g", "note": "으깨서 준비" },
+      { "name": "불린 쌀", "amount": "120g", "note": "30분 이상 불림" },
+      { "name": "채수 또는 물", "amount": "850ml", "note": "죽 끓이기용" },
+      { "name": "애호박", "amount": "40g", "note": "잘게 다지기" }
+    ],
+    "steps": [
+      { "heat": "강불", "time": "4분", "instruction": "생선을 끓는 물에 데쳐 건진 뒤 식혀 손끝으로 잔가시를 전수 확인하고 잘게 으깬다." },
+      { "heat": "중약불", "time": "16분", "instruction": "물 850ml에 불린 쌀과 애호박을 넣고 푹 끓인다." },
+      { "heat": "약불", "time": "5분", "instruction": "손질한 생선과 으깬 두부를 넣고 부드럽게 끓여 마무리한다." }
+    ],
+    "portions": {
+      "jain": "160~180g × 3~4팩 (아침 1끼)",
+      "solhee": "남은 죽에 파슬리/소금 약간"
+    },
+    "storage": {
+      "fridge": "생선류 냉장 48시간 이내 필수 소비",
+      "freezer": "냉동 불가 (두부·생선 식감 분리)",
+      "reheat": "전자레인지 1분 30초 (중심부 75℃ 이상 확인)"
+    },
+    "safetyCheckpoints": [
+      "생선은 손끝으로 한 번 이상 꼼꼼히 눌러 잔가시를 전수 확인한다.",
+      "48시간 이내에만 냉장 소비한다."
+    ]
+  },
+  {
+    "id": "chicken-veggie-curry",
+    "name": "닭안심 채소 카레",
+    "category": "덮밥·카레",
+    "emoji": "🍛",
+    "cookTime": 25,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "아기 순한 카레로 감자·당근·양파와 닭안심을 푹 끓인 덮밥 소스",
+    "ingredients": [
+      { "name": "닭안심", "amount": "200g", "note": "1cm 깍둑썰기" },
+      { "name": "감자", "amount": "120g", "note": "1cm 깍둑썰기" },
+      { "name": "당근·양파", "amount": "150g", "note": "1cm 깍둑썰기" },
+      { "name": "유아용 순한 카레가루", "amount": "35g", "note": "저염/순한맛" },
+      { "name": "물", "amount": "450ml", "note": "소스용" },
+      { "name": "식용유", "amount": "5g (1t)", "note": "볶기용" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "4분", "instruction": "식용유에 닭안심과 당근·양파·감자를 넣고 겉면이 익도록 볶는다." },
+      { "heat": "중약불", "time": "15분", "instruction": "물 450ml를 붓고 감자와 당근이 푹 익을 때까지 끓인다." },
+      { "heat": "약불", "time": "5분", "instruction": "카레가루 35g을 풀어 넣고 덩어리 없이 저으며 걸쭉하게 끓인다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (냉장 2 + 냉동 2팩) · 진밥 100g 곁들임",
+      "solhee": "1~2인분 (매운맛 취향 시 카레분말·후추 추가)"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 (감자 으깨짐 줄이려면 작게 썰기)",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분 (중간 1회 저음)"
+    },
+    "safetyCheckpoints": [
+      "모든 채소와 닭안심을 1cm 이하 크기로 통일해 씹기 좋게 조리한다.",
+      "향신료가 강한 일반 카레 대신 유아용 순한 카레가루를 사용한다."
+    ]
+  },
+  {
+    "id": "pork-tomato-meatsauce",
+    "name": "돼지고기 토마토 미트소스",
+    "category": "덮밥·카레",
+    "emoji": "🍅",
+    "cookTime": 25,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "밥에도 파스타에도 잘 어울리는 새콤달콤 다진 돼지고기 토마토 소스",
+    "ingredients": [
+      { "name": "다진 돼지고기(앞다리/안심)", "amount": "200g", "note": "핏물 제거" },
+      { "name": "양파·당근·버섯", "amount": "150g", "note": "잘게 다지기" },
+      { "name": "무염/저염 토마토 퓨레", "amount": "250g", "note": "또는 완숙 토마토" },
+      { "name": "물", "amount": "100ml", "note": "농도 조절" },
+      { "name": "식용유", "amount": "5g (1t)", "note": "볶기용" },
+      { "name": "올리고당", "amount": "8g (0.5T)", "note": "산미 중화" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "4분", "instruction": "식용유에 다진 돼지고기를 완전히 익도록 볶고 채소를 넣어 2분 더 볶는다." },
+      { "heat": "중약불", "time": "15분", "instruction": "토마토 퓨레 250g과 물 100ml를 붓고 뭉근히 끓인다." },
+      { "heat": "약불", "time": "3분", "instruction": "올리고당으로 산미를 부드럽게 맞춰 마무리한다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (진밥 덮밥 또는 짧은 마카로니)",
+      "solhee": "파스타 면과 함께 1~2인분 서브"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "돼지고기는 붉은기 없이 속까지 완전히 익힌다.",
+      "통방울토마토는 사용하지 않고 퓨레나 껍질 벗겨 다진 토마토를 사용한다."
+    ]
+  },
+  {
+    "id": "egg-shrimp-rice-bowl",
+    "name": "계란 새우 덮밥",
+    "category": "덮밥·카레",
+    "emoji": "🍤",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "탱글한 다진 새우와 몽글몽글한 계란을 부드럽게 얹은 덮밥",
+    "ingredients": [
+      { "name": "손질 생새우살", "amount": "150g", "note": "내장 제거 후 1cm 다지기" },
+      { "name": "계란", "amount": "2개", "note": "곱게 푼다" },
+      { "name": "양파", "amount": "60g", "note": "얇게 다지기" },
+      { "name": "물", "amount": "120ml", "note": "소스용" },
+      { "name": "진간장", "amount": "12g (0.8T)", "note": "간" },
+      { "name": "올리고당", "amount": "5g (0.3T)", "note": "단맛" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "4분", "instruction": "물 120ml, 간장, 올리고당에 양파를 넣고 투명해질 때까지 끓인다." },
+      { "heat": "중불", "time": "4분", "instruction": "1cm 이하로 썬 새우를 넣고 완전히 익힌다." },
+      { "heat": "약불", "time": "3분", "instruction": "푼 계란을 둘러 뚜껑을 닫고 완전히 익혀 밥에 올린다." }
+    ],
+    "portions": {
+      "jain": "소스 100~120g + 진밥 100g",
+      "solhee": "남은 소스 1인분 + 쪽파/김가루 추가"
+    },
+    "storage": {
+      "fridge": "해산물·계란류 냉장 48시간 이내",
+      "freezer": "냉동 불가 (새우·계란 식감 저하)",
+      "reheat": "전자레인지 1분 (중심부 뜨겁게 확인)"
+    },
+    "safetyCheckpoints": [
+      "새우는 탱글하고 질길 수 있어 반드시 1cm 이하로 잘게 다진다.",
+      "갑각류 알레르기 기이력 확인 및 계란·새우 완전 가열 필수."
+    ]
+  },
+  {
+    "id": "salmon-teriyaki-rice-bowl",
+    "name": "연어 데리야끼 덮밥",
+    "category": "덮밥·카레",
+    "emoji": "🍱",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "달짝지근 순한 간장 소스를 코팅한 부드러운 순살 연어 덮밥",
+    "ingredients": [
+      { "name": "순살 연어 필렛", "amount": "200g", "note": "1.5cm 한입 크기" },
+      { "name": "양파", "amount": "80g", "note": "잘게 채썰기" },
+      { "name": "진간장", "amount": "18g (1.2T)", "note": "순한 데리야끼" },
+      { "name": "올리고당", "amount": "12g (0.8T)", "note": "윤기·단맛" },
+      { "name": "물", "amount": "80ml", "note": "조림용" }
+    ],
+    "steps": [
+      { "heat": "중약불", "time": "5분", "instruction": "팬에 기름 살짝 두르고 연어를 앞뒤로 노릇하게 구운 뒤 식혀 잔가시를 확인한다." },
+      { "heat": "중약불", "time": "4분", "instruction": "양파, 간장, 올리고당, 물을 끓여 자작한 소스를 만든다." },
+      { "heat": "약불", "time": "2분", "instruction": "연어를 넣어 소스를 가볍게 버무려 마무리한다." }
+    ],
+    "portions": {
+      "jain": "연어·양파 소스 70~90g + 진밥 100g",
+      "solhee": "1인분 (아보카도/계란노른자 곁들임 추천)"
+    },
+    "storage": {
+      "fridge": "생선류 냉장 48시간 이내 필수 소진",
+      "freezer": "냉동 불가",
+      "reheat": "전자레인지 40~60초 따뜻하게 데우기"
+    },
+    "safetyCheckpoints": [
+      "조리 후 식혀 손끝으로 잔가시를 전수 확인한 뒤 소스에 버무린다.",
+      "48시간 이내 냉장 소진한다."
+    ]
+  },
+  {
+    "id": "pork-zucchini-jjajang",
+    "name": "돼지고기 애호박 짜장",
+    "category": "덮밥·카레",
+    "emoji": "🥣",
+    "cookTime": 20,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "자극적이지 않은 유아용 춘장으로 애호박·돼지고기를 볶아 끓인 순한 짜장",
+    "ingredients": [
+      { "name": "다진 돼지고기", "amount": "200g", "note": "핏물 제거" },
+      { "name": "애호박", "amount": "120g", "note": "1cm 깍둑썰기" },
+      { "name": "양파·감자", "amount": "180g", "note": "1cm 깍둑썰기" },
+      { "name": "유아용 순한 짜장가루", "amount": "35g", "note": "저염" },
+      { "name": "물", "amount": "400ml", "note": "소스용" },
+      { "name": "식용유", "amount": "5g (1t)", "note": "볶기용" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "5분", "instruction": "식용유에 돼지고기를 볶고 감자·양파·애호박을 넣어 함께 볶는다." },
+      { "heat": "중약불", "time": "10분", "instruction": "물 400ml를 붓고 채소가 부드럽게 익을 때까지 끓인다." },
+      { "heat": "약불", "time": "4분", "instruction": "짜장가루 35g을 풀어 덩어리 없이 농도를 맞춘다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (진밥 90~110g과 함께)",
+      "solhee": "1~2인분 (오이채/계란후라이 곁들임)"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "돼지고기와 감자가 완전히 익었는지 확인한다.",
+      "채소는 1cm 이하로 썰어 숟가락으로 뜨기 좋게 만든다."
+    ]
+  },
+  {
+    "id": "mild-tofu-beef-mapo",
+    "name": "순한 두부 소고기 마파덮밥",
+    "category": "덮밥·카레",
+    "emoji": "🍲",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48~72시간)",
+    "summary": "고추기름 없이 간장·참기름으로 고소하고 부드럽게 끓인 아기 마파두부",
+    "ingredients": [
+      { "name": "다진 소고기", "amount": "150g", "note": "핏물 제거" },
+      { "name": "연두부/찌개두부", "amount": "200g", "note": "1cm 깍둑썰기" },
+      { "name": "양파·애호박", "amount": "100g", "note": "잘게 다지기" },
+      { "name": "물", "amount": "200ml", "note": "소스용" },
+      { "name": "진간장·올리고당", "amount": "15g / 6g", "note": "순한 간" },
+      { "name": "전분물", "amount": "전분 8g + 물 25ml", "note": "농도용" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "4분", "instruction": "다진 소고기와 양파·애호박을 볶는다." },
+      { "heat": "중불", "time": "5분", "instruction": "물과 간장·올리고당을 넣고 끓인 뒤 두부를 살살 넣어 2분 더 끓인다." },
+      { "heat": "약불", "time": "2분", "instruction": "전분물을 둘러 농도를 맞추고 참기름 몇 방울로 마무리한다." }
+    ],
+    "portions": {
+      "jain": "120g × 3~4팩 + 진밥 100g",
+      "solhee": "남은 소스에 고춧가루·마늘 약간 추가"
+    },
+    "storage": {
+      "fridge": "냉장 48~72시간 이내 (두부 신선도 고려)",
+      "freezer": "냉동 불가 (두부 식감 스펀지화)",
+      "reheat": "전자레인지 1분 30초 (중심부 75℃ 이상)"
+    },
+    "safetyCheckpoints": [
+      "두부는 재가열 시 매우 뜨거우므로 반드시 식혀서 급여한다.",
+      "매운 양념 없이 순한 간장으로만 간한다."
+    ]
+  },
+  {
+    "id": "beef-onion-bulgogi-bowl",
+    "name": "소고기 양파 불고기덮밥",
+    "category": "덮밥·카레",
+    "emoji": "🥩",
+    "cookTime": 20,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "채 썬 양파가 푹 익어 달큰하고 촉촉한 순한 소불고기 덮밥",
+    "ingredients": [
+      { "name": "소불고기용 얇은 소고기", "amount": "200g", "note": "1cm 이하 잘게 썰기" },
+      { "name": "양파", "amount": "120g", "note": "얇게 채썰기" },
+      { "name": "당근·버섯", "amount": "60g", "note": "잘게 썰기" },
+      { "name": "진간장", "amount": "20g (1.3T)", "note": "밑간" },
+      { "name": "올리고당", "amount": "10g (0.7T)", "note": "단맛" },
+      { "name": "물·참기름", "amount": "100ml / 5g", "note": "자작하게" }
+    ],
+    "steps": [
+      { "heat": "준비", "time": "5분", "instruction": "1cm로 자른 소고기에 간장·올리고당·참기름으로 가볍게 밑간한다." },
+      { "heat": "중불", "time": "8분", "instruction": "양파·당근·버섯과 물 100ml를 넣고 고기와 함께 자작하게 볶듯 끓인다." },
+      { "heat": "약불", "time": "2분", "instruction": "고기가 부드럽게 익으면 불을 끈다." }
+    ],
+    "portions": {
+      "jain": "100~120g × 3~4팩 + 진밥 100g",
+      "solhee": "남은 불고기 200g (파·깨 추가)"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초"
+    },
+    "safetyCheckpoints": [
+      "얇은 불고기라도 길면 질길 수 있어 조리 전후 1cm 이하로 잘게 썬다."
+    ]
+  },
+  {
+    "id": "pollack-seaweed-soup",
+    "name": "황태채 미역국",
+    "category": "국·탕",
+    "emoji": "🥣",
+    "cookTime": 25,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "뽀얗고 구수하게 우러나는 황태채와 부드러운 미역국",
+    "ingredients": [
+      { "name": "황태채", "amount": "40g", "note": "불려서 가시 확인 후 잘게 자름" },
+      { "name": "불린 미역", "amount": "120g", "note": "0.5~1cm 자르기" },
+      { "name": "물", "amount": "1,000ml", "note": "육수용" },
+      { "name": "참기름", "amount": "10g (1T)", "note": "볶기용" },
+      { "name": "국간장", "amount": "18g (1.2T)", "note": "간" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "3분", "instruction": "물에 불려 물기를 짜고 가시를 확인한 황태채와 미역을 참기름에 볶는다." },
+      { "heat": "강불→중약불", "time": "20분", "instruction": "물 1,000ml를 붓고 끓어오르면 중약불로 18~20분 뽀얗게 끓인다." },
+      { "heat": "약불", "time": "2분", "instruction": "국간장으로 간을 맞추고 마무리한다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩",
+      "solhee": "400g (국간장·다진 마늘 약간 추가)"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간 (건어물 베이스)",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "황태채는 불린 뒤 손끝으로 숨은 잔가시를 꼼꼼히 확인해 제거한다.",
+      "미역은 입에 붙지 않도록 0.5~1cm 크기로 자른다."
+    ]
+  },
+  {
+    "id": "potato-egg-soup",
+    "name": "감자 계란국",
+    "category": "국·탕",
+    "emoji": "🥔",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "포슬포슬한 감자와 부드러운 계란이 들어간 담백한 15분 맑은 국",
+    "ingredients": [
+      { "name": "감자", "amount": "180g", "note": "1cm 나박/깍둑썰기" },
+      { "name": "계란", "amount": "2개", "note": "곱게 푼다" },
+      { "name": "물 + 코인육수", "amount": "900ml + 1알", "note": "육수" },
+      { "name": "국간장", "amount": "15g (1T)", "note": "간" }
+    ],
+    "steps": [
+      { "heat": "강불→중약불", "time": "10분", "instruction": "육수에 감자 180g을 넣고 속까지 폭신하게 익힌다." },
+      { "heat": "약불", "time": "3분", "instruction": "국간장으로 간하고 푼 계란을 천천히 둘러 완전히 익힌다." }
+    ],
+    "portions": {
+      "jain": "120g × 3팩",
+      "solhee": "350g (대파·후추 추가)"
+    },
+    "storage": {
+      "fridge": "계란류 냉장 48시간 이내",
+      "freezer": "냉동 불가 (감자·계란 식감 분리)",
+      "reheat": "전자레인지 1분 30초 (중심부 75℃ 이상)"
+    },
+    "safetyCheckpoints": [
+      "계란은 완전히 익히고 48시간 이내 냉장 소비한다."
+    ]
+  },
+  {
+    "id": "clear-cabbage-beef-soup",
+    "name": "배추 맑은 소고기국",
+    "category": "국·탕",
+    "emoji": "🥬",
+    "cookTime": 30,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "알배추의 달달한 채수가 우러난 깔끔하고 시원한 소고기국",
+    "ingredients": [
+      { "name": "국거리 소고기", "amount": "180g", "note": "1cm 썰기" },
+      { "name": "알배추", "amount": "180g", "note": "줄기 얇게 1cm 썰기" },
+      { "name": "물 + 코인육수", "amount": "1,000ml + 1알", "note": "육수" },
+      { "name": "참기름", "amount": "10g (1T)", "note": "볶기용" },
+      { "name": "국간장", "amount": "18g (1.2T)", "note": "간" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "3분", "instruction": "참기름에 소고기와 배추 줄기 부분을 먼저 볶는다." },
+      { "heat": "강불→중약불", "time": "22분", "instruction": "물과 코인육수를 붓고 끓여 거품을 걷고 중약불로 20분 끓인다." },
+      { "heat": "약불", "time": "3분", "instruction": "국간장을 넣고 마무리한다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (냉장 2 + 냉동 2팩)",
+      "solhee": "400g"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "배추 심지는 질기지 않도록 푹 끓여 손가락으로 눌릴 정도가 되면 급여한다."
+    ]
+  },
+  {
+    "id": "mild-chicken-gomtang",
+    "name": "순한 닭곰탕",
+    "category": "국·탕",
+    "emoji": "🍗",
+    "cookTime": 35,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "기름기 적은 닭안심과 무·대파로 맑고 진하게 끓인 보양 국",
+    "ingredients": [
+      { "name": "닭안심", "amount": "250g", "note": "힘줄 제거" },
+      { "name": "무", "amount": "150g", "note": "큼직하게 썰어 육수낸 뒤 1cm 썰기" },
+      { "name": "물", "amount": "1,100ml", "note": "육수용" },
+      { "name": "국간장", "amount": "15g (1T)", "note": "순한 간" }
+    ],
+    "steps": [
+      { "heat": "강불", "time": "5분", "instruction": "닭안심과 무에 물 1,100ml를 붓고 끓여 거품을 걷는다." },
+      { "heat": "중약불", "time": "25분", "instruction": "푹 끓인 뒤 닭안심을 건져 결대로 잘게 찢어 다시 넣고 국간장으로 간한다." }
+    ],
+    "portions": {
+      "jain": "120g × 4팩 (진밥 말아 국밥으로 활용)",
+      "solhee": "400g (후추·송송 썬 대파 추가)"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 1분 30초~2분"
+    },
+    "safetyCheckpoints": [
+      "닭안심 힘줄을 제거하고 1cm 길이로 잘게 찢는다.",
+      "기름이 떠오르면 식힌 후 걷어내고 소분한다."
+    ]
+  },
+  {
+    "id": "tofu-egg-perilla-soup",
+    "name": "두부 계란 들깨국",
+    "category": "국·탕",
+    "emoji": "🥣",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "고소한 껍질 들깨가루와 연두부·계란으로 부드럽게 끓인 국",
+    "ingredients": [
+      { "name": "연두부/찌개두부", "amount": "150g", "note": "1cm 깍둑썰기" },
+      { "name": "계란", "amount": "1개", "note": "곱게 푼다" },
+      { "name": "들깨가루(껍질 벗긴 것)", "amount": "20g (2T)", "note": "물에 풀어 사용" },
+      { "name": "물 + 코인육수", "amount": "800ml + 1알", "note": "육수" },
+      { "name": "국간장", "amount": "12g (0.8T)", "note": "간" }
+    ],
+    "steps": [
+      { "heat": "강불→중불", "time": "7분", "instruction": "육수가 끓으면 두부와 물에 푼 들깨가루를 넣고 5분 끓인다." },
+      { "heat": "약불", "time": "3분", "instruction": "국간장으로 간하고 푼 계란을 둘러 완전히 익힌다." }
+    ],
+    "portions": {
+      "jain": "120g × 3팩",
+      "solhee": "350g"
+    },
+    "storage": {
+      "fridge": "계란·두부류 냉장 48시간 이내",
+      "freezer": "냉동 불가 (두부·들깨 분리)",
+      "reheat": "전자레인지 1분 30초 (중간 1회 젓기)"
+    },
+    "safetyCheckpoints": [
+      "들깨가루가 들러붙지 않게 바닥까지 잘 저으며 끓인다.",
+      "48시간 이내 냉장 소비한다."
+    ]
+  },
+  {
+    "id": "tofu-meat-patty",
+    "name": "두부 고기완자",
+    "category": "집어먹는 반찬",
+    "emoji": "🧆",
+    "cookTime": 20,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "두부를 듬뿍 섞어 촉촉하고 손으로 집어먹기 좋은 한입 고기완자",
+    "ingredients": [
+      { "name": "다진 소고기 또는 돼지고기", "amount": "200g", "note": "핏물 제거" },
+      { "name": "두부", "amount": "120g", "note": "면보로 물기 꽉 짜기" },
+      { "name": "당근·양파", "amount": "60g", "note": "곱게 다지기" },
+      { "name": "전분가루", "amount": "10g (1T)", "note": "결합용" },
+      { "name": "진간장·참기름", "amount": "7g / 5g", "note": "밑간" }
+    ],
+    "steps": [
+      { "heat": "준비", "time": "5분", "instruction": "모든 재료를 치댄 뒤 동글납작한 미니 완자 모양으로 빚는다." },
+      { "heat": "약불", "time": "10분", "instruction": "기름 두른 팬에 올리고 뚜껑을 덮어 속까지 완전히 익히며 앞뒤로 굽는다." }
+    ],
+    "portions": {
+      "jain": "완자 3~4개 (40~60g)",
+      "solhee": "잔여 완자 케첩/간장 곁들여 밥반찬"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 1회분 소분 후 2주 이내 소비",
+      "reheat": "전날 밤 냉장 해동 → 전자레인지 45~60초 (중심부 확인)"
+    },
+    "safetyCheckpoints": [
+      "완자 가운데를 갈라 붉은기 없이 속까지 완전히 익었는지 확인한다.",
+      "입에 쏙 들어가게 납작하고 작게 빚는다."
+    ]
+  },
+  {
+    "id": "zucchini-tuna-pancake",
+    "name": "애호박·참치 야채전",
+    "category": "집어먹는 반찬",
+    "emoji": "🥞",
+    "cookTime": 15,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "기름 뺀 순한 참치와 애호박을 섞어 노릇하게 구운 핑거푸드 전",
+    "ingredients": [
+      { "name": "살코기 참치캔", "amount": "100g", "note": "뜨거운 물로 기름·염분 제거" },
+      { "name": "애호박", "amount": "100g", "note": "잘게 다지기" },
+      { "name": "당근·양파", "amount": "50g", "note": "잘게 다지기" },
+      { "name": "계란", "amount": "1개", "note": "반죽용" },
+      { "name": "부침가루 또는 밀가루", "amount": "20g (2T)", "note": "반죽 농도" }
+    ],
+    "steps": [
+      { "heat": "준비", "time": "5분", "instruction": "참치 기름을 빼고 다진 채소·계란·가루를 골고루 섞는다." },
+      { "heat": "중약불", "time": "8분", "instruction": "한 숟가락씩 동그랗게 떠서 앞뒤로 노릇하게 부친다." }
+    ],
+    "portions": {
+      "jain": "작은 전 2~3장 (40~60g)",
+      "solhee": "잔여분 간장 살짝 찍어 서브"
+    },
+    "storage": {
+      "fridge": "냉장 48시간 (계란·참치 포함)",
+      "freezer": "냉동 가능 · 종이호일 사이 넣어 2주 이내",
+      "reheat": "전자레인지 40~60초 또는 마른 팬에 살짝 데우기"
+    },
+    "safetyCheckpoints": [
+      "참치캔은 뜨거운 물로 헹궈 나트륨을 줄여 사용한다.",
+      "냉장 보관 시 48시간 이내 섭취한다."
+    ]
+  },
+  {
+    "id": "seaweed-cheese-eggroll",
+    "name": "김·치즈 계란말이",
+    "category": "집어먹는 반찬",
+    "emoji": "🧀",
+    "cookTime": 10,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "아기용 김과 저염 치즈를 넣어 짭조름하고 부드러운 필수 계란반찬",
+    "ingredients": [
+      { "name": "계란", "amount": "3개", "note": "곱게 풀어 체에 내리면 부드러움" },
+      { "name": "아기용 김", "amount": "1~2봉", "note": "부수거나 1장 펼침" },
+      { "name": "유아용 저염 치즈", "amount": "1장", "note": "찢어 올림" },
+      { "name": "식용유", "amount": "5g (1t)", "note": "팬 코팅" }
+    ],
+    "steps": [
+      { "heat": "약불", "time": "6분", "instruction": "팬에 푼 계란을 얇게 붓고 김·치즈를 올려 천천히 돌돌 말아 속까지 익힌다." },
+      { "heat": "식힘", "time": "3분", "instruction": "한 김 식힌 뒤 1cm 두께로 썰어 낸다." }
+    ],
+    "portions": {
+      "jain": "2~3조각 (40~50g)",
+      "solhee": "남은 조각 1회분"
+    },
+    "storage": {
+      "fridge": "계란·유제품 냉장 48시간 이내 필수",
+      "freezer": "냉동 불가",
+      "reheat": "먹을 만큼 전자레인지 20~30초"
+    },
+    "safetyCheckpoints": [
+      "치즈 때문에 가운데 계란이 덜 익지 않도록 약불에서 충분히 익힌다.",
+      "48시간 이내에만 냉장 섭취한다."
+    ]
+  },
+  {
+    "id": "soy-pan-meat",
+    "name": "소고기·돼지고기 간장 팬구이",
+    "category": "집어먹는 반찬",
+    "emoji": "🍖",
+    "cookTime": 15,
+    "freezable": true,
+    "freezeLabel": "냉동 가능 (2주)",
+    "summary": "부드러운 부위를 순한 간장·올리고당 양념에 노릇하게 구운 집어먹는 고기반찬",
+    "ingredients": [
+      { "name": "소고기 또는 돼지 안심", "amount": "200g", "note": "1cm 깍둑 또는 얇게 썰기" },
+      { "name": "진간장", "amount": "15g (1T)", "note": "밑간" },
+      { "name": "올리고당", "amount": "7g (0.5T)", "note": "단맛" },
+      { "name": "참기름", "amount": "5g (0.5T)", "note": "향" }
+    ],
+    "steps": [
+      { "heat": "준비", "time": "5분", "instruction": "1cm 크기로 썬 고기에 간장·올리고당·참기름으로 밑간한다." },
+      { "heat": "중약불", "time": "8분", "instruction": "팬에 타지 않게 뒤적이면서 속까지 완전히 익혀 구워낸다." }
+    ],
+    "portions": {
+      "jain": "40~50g (손으로 집어먹기 좋은 크기)",
+      "solhee": "남은 고기 100g+ 상추/밥 곁들임"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 가능 · 2주 이내 소비",
+      "reheat": "전자레인지 30~40초 (물 한 방울 뿌려 촉촉하게)"
+    },
+    "safetyCheckpoints": [
+      "고기는 너무 바짝 태워 딱딱해지지 않게 중약불에서 촉촉히 굽는다.",
+      "1cm 이하 크기로 자른다."
+    ]
+  },
+  {
+    "id": "mild-chicken-potato-braise",
+    "name": "순한 닭안심 감자조림",
+    "category": "집어먹는 반찬",
+    "emoji": "🥔",
+    "cookTime": 20,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (72시간)",
+    "summary": "아이들이 좋아하는 감자와 부드러운 닭안심을 달큰한 간장에 자작하게 조림",
+    "ingredients": [
+      { "name": "닭안심", "amount": "180g", "note": "1cm 깍둑썰기" },
+      { "name": "감자", "amount": "150g", "note": "1cm 깍둑썰기" },
+      { "name": "당근", "amount": "40g", "note": "1cm 깍둑썰기" },
+      { "name": "물", "amount": "180ml", "note": "조림용" },
+      { "name": "진간장·올리고당", "amount": "18g / 10g", "note": "순한 조림장" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "3분", "instruction": "팬에 닭안심과 감자·당근을 가볍게 볶는다." },
+      { "heat": "중약불", "time": "15분", "instruction": "물과 간장·올리고당을 붓고 국물이 자작해질 때까지 조린다." }
+    ],
+    "portions": {
+      "jain": "50~60g (밥반찬)",
+      "solhee": "100g+ 밥반찬"
+    },
+    "storage": {
+      "fridge": "냉장 최대 72시간",
+      "freezer": "냉동 비권장 (감자 식감 푸석해짐)",
+      "reheat": "전자레인지 45~60초"
+    },
+    "safetyCheckpoints": [
+      "닭안심 힘줄을 제거하고 감자·당근 모두 1cm 크기로 익힌다."
+    ]
+  },
+  {
+    "id": "pan-mackerel-flounder",
+    "name": "순살 고등어·가자미 팬구이",
+    "category": "집어먹는 반찬",
+    "emoji": "🐠",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장 전용 (48시간)",
+    "summary": "에어프라이어 없이 종이호일 깔아 팬에 깔끔하게 구운 순살 생선구이",
+    "ingredients": [
+      { "name": "순살 고등어 또는 가자미 필렛", "amount": "200g", "note": "키친타월 물기 제거" },
+      { "name": "식용유", "amount": "5g (1t)", "note": "팬 굽기용" },
+      { "name": "소금", "amount": "1꼬집", "note": "아주 약하게" }
+    ],
+    "steps": [
+      { "heat": "중약불", "time": "8분", "instruction": "종이호일을 깐 팬에 기름을 살짝 두르고 순살 생선을 앞뒤 각 3~4분 노릇하게 굽는다." },
+      { "heat": "불 끔", "time": "검수", "instruction": "충분히 식힌 뒤 살을 발라 손끝으로 잔가시를 전수 확인한다." }
+    ],
+    "portions": {
+      "jain": "40~50g",
+      "solhee": "남은 생선 1토막"
+    },
+    "storage": {
+      "fridge": "생선류 냉장 48시간 이내 필수 소진",
+      "freezer": "냉동 불가",
+      "reheat": "전자레인지 30~40초 따뜻하게 데우기"
+    },
+    "safetyCheckpoints": [
+      "순살 제품이어도 반드시 손끝으로 뼈·잔가시를 전수 확인한다.",
+      "48시간 이내 냉장 소진한다."
+    ]
+  },
+  {
+    "id": "egg-seaweed-beef-riceball",
+    "name": "계란·김·소고기 주먹밥",
+    "category": "집어먹는 반찬",
+    "emoji": "🍙",
+    "cookTime": 15,
+    "freezable": false,
+    "freezeLabel": "냉장/당일 (24~48시간)",
+    "summary": "입맛 없을 때 손으로 쏙쏙 집어먹기 좋은 한입 영양 주먹밥",
+    "ingredients": [
+      { "name": "따뜻한 진밥", "amount": "150g", "note": "아기 밥" },
+      { "name": "다진 소고기 볶음", "amount": "40g", "note": "간장 살짝 볶아 준비" },
+      { "name": "스크램블 계란", "amount": "1개분", "note": "잘게 으깨기" },
+      { "name": "아기용 김가루·참기름", "amount": "1봉 / 5g", "note": "고소한 마무리" }
+    ],
+    "steps": [
+      { "heat": "중불", "time": "5분", "instruction": "다진 소고기와 계란을 각각 완전히 익혀 잘게 다진다." },
+      { "heat": "조립", "time": "5분", "instruction": "따뜻한 밥에 재료·김가루·참기름을 섞어 한입 크기로 동그랗게 뭉친다." }
+    ],
+    "portions": {
+      "jain": "한입 크기 주먹밥 4~5알 (1끼)",
+      "solhee": "남은 밥·재료로 왕주먹밥"
+    },
+    "storage": {
+      "fridge": "밥·계란류 당일~48시간 이내 (가급적 바로 섭취)",
+      "freezer": "냉동 불가 (밥알·계란 퍼석해짐)",
+      "reheat": "전자레인지 20~30초 살짝 데워 촉촉하게"
+    },
+    "safetyCheckpoints": [
+      "한입에 쏙 들어가 목에 걸리지 않도록 작고 동그랗게 빚는다.",
+      "물과 함께 천천히 꼭꼭 씹어 먹도록 지도한다."
+    ]
+  }
+]
