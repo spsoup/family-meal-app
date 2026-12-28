@@ -5,24 +5,24 @@
     "period": "2026.12.30(수) ~ 2027.01.03(일)",
     "startDate": "2026-12-30",
     "endDate": "2027-01-03",
-    "cookSummary": "12/31(목) 첫 조리 · 50분",
-    "operationNote": "12/31(목) 첫 조리 시작(보유 중인 냉동 닭안심 브로콜리죽 4팩 소진 병행). 다음 주(1/3 일)부터 일·수 주 2회 정규 루틴 전환.",
+    "cookSummary": "12/31(목) 첫 조리 · 60분 (4종 병렬)",
+    "operationNote": "보유 중이던 닭안심 브로콜리죽은 12/28~29 소진 완료! 12/30~31 아침은 계란밥·김 등 간편식으로 넘기고, 12/31(목) 첫 조리 때 새 아침 죽(소고기 단호박죽 6팩)을 함께 끓여 1/1(금)부터 시작합니다. 1/3(일)부터 일·수 주 2회 정규 루틴 전환.",
     "initialFreezer": {
-      "porridge": 4,
+      "porridge": 0,
       "porridgeTarget": 4,
-      "porridgeLabel": "닭안심 브로콜리죽",
+      "porridgeLabel": "소고기 단호박죽 (12/31 +4팩)",
       "dinnerStock": 0,
       "dinnerStockTarget": 4,
-      "dinnerStockLabel": "저녁 국·덮밥소스"
+      "dinnerStockLabel": "저녁 국·덮밥소스 (12/31 +4팩)"
     },
     "featuredRecipeIds": [
+      "beef-sweet-pumpkin-porridge",
       "beef-radish-soup",
       "beef-mushroom-rice-sauce",
-      "pan-salmon-potato",
-      "chicken-broccoli-porridge"
+      "pan-salmon-potato"
     ],
     "recipeBadges": {
-      "chicken-broccoli-porridge": "이번 식단 · 보유중"
+      "beef-sweet-pumpkin-porridge": "이번 식단 · 새 아침죽"
     },
     "days": [
       {
@@ -31,27 +31,27 @@
         "dayOfWeek": "수",
         "isWeekday": true,
         "tags": ["쿠팡 첫 주문"],
-        "breakfast": "닭안심 브로콜리죽 (보유분 #1)",
-        "breakfastRecipeIds": ["chicken-broccoli-porridge"],
+        "breakfast": "계란밥 + 아기용 김 (간편 아침)",
+        "breakfastRecipeIds": [],
         "dinner": "기존 반찬 또는 계란밥 + 김",
         "dinnerRecipeIds": [],
         "solheeSub": "유연하게 자유 식사",
         "daycareLunch": "",
-        "memo": "밤 20시 쿠팡 첫 주문"
+        "memo": "밤 20시 쿠팡 첫 주문 (단호박·다진소고기 포함)"
       },
       {
         "date": "2026-12-31",
         "shortDate": "12/31",
         "dayOfWeek": "목",
         "isWeekday": true,
-        "tags": ["첫 조리 50분"],
-        "breakfast": "닭안심 브로콜리죽 (보유분 #2)",
-        "breakfastRecipeIds": ["chicken-broccoli-porridge"],
+        "tags": ["첫 조리 60분"],
+        "breakfast": "부드러운 계란 스크램블 진밥 + 아기용 김",
+        "breakfastRecipeIds": [],
         "dinner": "진밥 + 팬 연어 감자구이 + 소고기 뭇국",
         "dinnerRecipeIds": ["pan-salmon-potato", "beef-radish-soup"],
         "solheeSub": "소고기 뭇국",
         "daycareLunch": "",
-        "memo": "저녁 19시 첫 조리(50분)"
+        "memo": "저녁 19시 첫 조리(60분 · 쌀 150g 30분 전 미리 불림)"
       },
       {
         "date": "2027-01-01",
@@ -59,8 +59,8 @@
         "dayOfWeek": "금",
         "isWeekday": true,
         "tags": ["연어 48시간 마감"],
-        "breakfast": "닭안심 브로콜리죽 (보유분 #3)",
-        "breakfastRecipeIds": ["chicken-broccoli-porridge"],
+        "breakfast": "소고기 단호박죽 (#1 · 냉장)",
+        "breakfastRecipeIds": ["beef-sweet-pumpkin-porridge"],
         "dinner": "소고기 버섯덮밥(+계란후라이·김가루) + 팬 연어 감자구이",
         "dinnerRecipeIds": ["beef-mushroom-rice-sauce", "pan-salmon-potato"],
         "solheeSub": "소고기 뭇국 · 버섯덮밥",
@@ -73,8 +73,8 @@
         "dayOfWeek": "토",
         "isWeekday": false,
         "tags": ["정규 주문"],
-        "breakfast": "닭안심 브로콜리죽 (보유분 #4)",
-        "breakfastRecipeIds": ["chicken-broccoli-porridge"],
+        "breakfast": "소고기 단호박죽 (#2 · 냉장)",
+        "breakfastRecipeIds": ["beef-sweet-pumpkin-porridge"],
         "dinner": "소고기 뭇국 국밥 + 김 계란말이 (또는 외식 유연)",
         "dinnerRecipeIds": ["beef-radish-soup"],
         "solheeSub": "소고기 뭇국 · 버섯덮밥",
@@ -87,8 +87,8 @@
         "dayOfWeek": "일",
         "isWeekday": false,
         "tags": ["정규 루틴 시작"],
-        "breakfast": "계란밥 + 김 (또는 잔여 버섯덮밥)",
-        "breakfastRecipeIds": ["beef-mushroom-rice-sauce"],
+        "breakfast": "소고기 단호박죽 (#3 · 냉동 해동) 또는 계란밥 + 김",
+        "breakfastRecipeIds": ["beef-sweet-pumpkin-porridge", "beef-mushroom-rice-sauce"],
         "dinner": "정규 루틴 첫 조리 메뉴 개시",
         "dinnerRecipeIds": [],
         "solheeSub": "정규 조리 연동",
@@ -101,33 +101,38 @@
         "id": "cook-2026-12-31",
         "date": "2026-12-31",
         "title": "12/31(목) 저녁 첫 조리",
-        "timeLabel": "저녁 19:00 · 50분",
-        "durationMinutes": 50,
+        "timeLabel": "저녁 19:00 · 60분",
+        "durationMinutes": 60,
         "equipment": ["인덕션 2구", "전자레인지 찜기", "에어프라이어 없음"],
-        "recipeIds": ["beef-radish-soup", "beef-mushroom-rice-sauce", "pan-salmon-potato"],
-        "summary": "소고기 뭇국 + 버섯덮밥 소스 + 팬 연어 감자구이 3종 동시 조리",
+        "recipeIds": [
+          "beef-sweet-pumpkin-porridge",
+          "beef-radish-soup",
+          "beef-mushroom-rice-sauce",
+          "pan-salmon-potato"
+        ],
+        "summary": "소고기 단호박죽 + 소고기 뭇국 + 버섯덮밥 소스 + 팬 연어 감자구이 4종 병렬 조리",
         "timeline": [
           {
             "id": "step-1",
             "range": "00~08분",
             "zone": "손질 · 찜기",
-            "task": "소고기 2종 핏물 제거, 감자 150g 1cm 썰어 전자레인지 찜기 4분 가동, 양파·버섯 다지기, 연어 물기 제거 후 소금 1꼬집 밑간",
+            "task": "소고기(국거리 200g·다진 350g) 핏물 제거, 감자 150g 1cm 썰어 전자레인지 찜기 4분 가동, 양파·버섯 다지기, 연어 물기 제거 후 소금 1꼬집 밑간 (쌀 150g은 미리 불려 둠)",
             "timerMinutes": 4,
             "timerLabel": "감자 찜기 4분"
           },
           {
             "id": "step-2",
             "range": "08~15분",
-            "zone": "1구 냄비",
-            "task": "[1구 냄비] 소고기 뭇국 고기·무 볶고 물·코인육수 부어 강불 → 끓으면 거품 걷고 중약불 20분 타이머 / 덮밥 양념·전분물 계량",
-            "timerMinutes": 20,
-            "timerLabel": "뭇국 중약불 20분"
+            "zone": "1구 냄비 · 찜기",
+            "task": "[1구 냄비] 소고기 뭇국 고기·무 볶고 물·코인육수 부어 강불 → 끓으면 거품 걷고 중약불 20분 타이머 / [찜기] 손질 단호박 200g+물 2T 전자레인지 5분 가동 후 곱게 으깨기 / 덮밥 양념·전분물 계량",
+            "timerMinutes": 5,
+            "timerLabel": "단호박 찜기 5분"
           },
           {
             "id": "step-3",
             "range": "15~28분",
             "zone": "2구 팬",
-            "task": "[2구 팬] 소고기 버섯덮밥 소스 볶고 5분 끓인 뒤 약불 전분물 농도 맞춰 완성·그릇에 덜기",
+            "task": "[2구 팬] 소고기 버섯덮밥 소스(다진소고기 200g) 볶고 5분 끓인 뒤 약불 전분물 농도 맞춰 완성·그릇에 덜기",
             "timerMinutes": 5,
             "timerLabel": "덮밥 끓이기 5분"
           },
@@ -135,17 +140,25 @@
             "id": "step-4",
             "range": "28~38분",
             "zone": "2구 팬 · 1구 냄비",
-            "task": "[2구 팬] 키친타월로 닦고 연어 앞뒤 6분 구우며 찐 감자·버터 2분 굽기 / [1구 냄비] 35분경 뭇국 마늘·국간장 넣고 3분 후 종료",
+            "task": "[2구 팬] 키친타월로 닦고 연어 앞뒤 6분 구우며 찐 감자·버터 2분 굽기 / [1구 냄비] 35분경 뭇국 마늘·국간장 넣고 3분 후 종료·그릇에 옮기기",
             "timerMinutes": 3,
             "timerLabel": "뭇국 마무리 3분"
           },
           {
             "id": "step-5",
-            "range": "38~50분",
-            "zone": "식힘 · 소분 · 검수",
-            "task": "뭇국·덮밥소스 찬물 중탕 식힘 및 소분·라벨링, 연어 식혀 손끝으로 잔가시 전수 확인 후 냉장 보관",
-            "timerMinutes": 10,
-            "timerLabel": "식힘 체크 10분"
+            "range": "38~55분",
+            "zone": "1구 냄비",
+            "task": "[1구 냄비] 헹군 뒤 참기름에 다진 소고기 150g·불린 쌀 150g 볶고 물 900ml 부어 중약불 12~15분 끓인 뒤 으깬 단호박 넣고 약불 3분 마무리 (죽 끓는 동안 뭇국·덮밥소스 찬물 중탕 식힘 및 연어 잔가시 검수)",
+            "timerMinutes": 17,
+            "timerLabel": "단호박죽 끓이기 17분"
+          },
+          {
+            "id": "step-6",
+            "range": "55~60분",
+            "zone": "식힘 · 소분 · 라벨링",
+            "task": "소고기 단호박죽 찬물 중탕 식힘 후 180g×6팩(냉장2+냉동4), 뭇국·덮밥소스 각 4팩(냉장2+냉동2) 라벨링 보관",
+            "timerMinutes": 5,
+            "timerLabel": "소분·라벨링 5분"
           }
         ]
       }
@@ -156,7 +169,7 @@
         "title": "12/30(수) 쿠팡 로켓프레시 첫 주문",
         "orderDate": "2026-12-30",
         "orderTimeLabel": "12/30(수) 밤 20시 주문",
-        "summary": "소고기 2종 · 순살 연어 · 무 · 양파 · 버섯 · 감자",
+        "summary": "소고기 2종(다진소고기 400g) · 순살 연어 · 손질 단호박 · 무 · 양파 · 버섯 · 감자",
         "categories": [
           {
             "name": "육류·수산물",
@@ -170,8 +183,8 @@
               {
                 "id": "w53-meat-2",
                 "name": "다진 소고기",
-                "amount": "200~300g",
-                "usage": "소고기 버섯덮밥 소스 (200g 사용)"
+                "amount": "350~400g",
+                "usage": "소고기 버섯덮밥 소스(200g) + 소고기 단호박죽(150g)"
               },
               {
                 "id": "w53-meat-3",
@@ -213,6 +226,12 @@
                 "name": "감자 소포장",
                 "amount": "1봉 (150g)",
                 "usage": "팬 연어 감자구이"
+              },
+              {
+                "id": "w53-veg-6",
+                "name": "손질 단호박 (냉장 또는 냉동)",
+                "amount": "1팩 (200~300g)",
+                "usage": "소고기 단호박죽 (씨·껍질 제거 200g 사용)"
               }
             ]
           },
@@ -236,9 +255,10 @@
               { "id": "w53-pantry-4", "name": "진간장·국간장", "amount": "보유 확인", "usage": "뭇국·덮밥 양념" },
               { "id": "w53-pantry-5", "name": "올리고당", "amount": "보유 확인", "usage": "소고기 버섯덮밥 소스" },
               { "id": "w53-pantry-6", "name": "감자전분", "amount": "보유 확인", "usage": "덮밥 전분물 (10g)" },
-              { "id": "w53-pantry-7", "name": "참기름", "amount": "보유 확인", "usage": "뭇국·덮밥 마무리" },
+              { "id": "w53-pantry-7", "name": "참기름", "amount": "보유 확인", "usage": "뭇국·덮밥·단호박죽" },
               { "id": "w53-pantry-8", "name": "버터", "amount": "보유 확인", "usage": "팬 연어 감자구이 (5g)" },
-              { "id": "w53-pantry-9", "name": "마스킹테이프·유성매직", "amount": "보유 확인", "usage": "소분 용기 메뉴명·날짜 라벨링" }
+              { "id": "w53-pantry-9", "name": "마스킹테이프·유성매직", "amount": "보유 확인", "usage": "소분 용기 메뉴명·날짜 라벨링" },
+              { "id": "w53-pantry-10", "name": "쌀 (불린 쌀용)", "amount": "보유 확인 (150g)", "usage": "소고기 단호박죽 (조리 30분 전 미리 불림)" }
             ]
           }
         ]
