@@ -241,8 +241,10 @@ export default function HomeTab({
       {/* 3. Cooking Schedule Card(s) */}
       {week.cookingSessions?.map((session) => {
         const stepChecks = cookingChecks?.[`${week.id}:${session.id}`] ?? {}
-        const totalSteps = session.timeline?.length ?? 0
-        const doneSteps = (session.timeline ?? []).filter((s) => stepChecks[s.id]).length
+        const sessionRecipes = (session.recipeIds ?? [])
+          .map((id) => recipeMap[id])
+          .filter(Boolean)
+        const doneDishes = sessionRecipes.filter((r) => Boolean(stepChecks[`dish:${r.id}`])).length
         return (
           <section
             key={session.id}
@@ -270,11 +272,38 @@ export default function HomeTab({
               {session.summary}
             </p>
 
-            <div className="mt-2.5 flex flex-wrap gap-1.5">
+            {/* Clickable Per-Dish Recipe Chips */}
+            {sessionRecipes.length > 0 && (
+              <div className="mt-2.5 flex flex-wrap gap-1.5">
+                {sessionRecipes.map((recipe) => {
+                  const style = getCategoryStyle(recipe.category)
+                  const done = Boolean(stepChecks[`dish:${recipe.id}`])
+                  return (
+                    <button
+                      key={recipe.id}
+                      id={`home-cook-chip-${recipe.id}`}
+                      type="button"
+                      onClick={() => onSelectRecipe(recipe)}
+                      className={`tap-scale inline-flex items-center gap-1 rounded-xl border ${style.border} ${style.softBg} px-2.5 py-1 text-[11.5px] font-bold text-[#1E3A5F] ${
+                        done ? 'opacity-60 line-through' : ''
+                      }`}
+                    >
+                      <span>{recipe.emoji}</span>
+                      <span>{recipe.name}</span>
+                      <span className="text-[10px] font-semibold text-[#6C839E] tabular-nums">
+                        · {recipe.cookTime}분
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            )}
+
+            <div className="mt-2 flex flex-wrap gap-1.5">
               {session.equipment?.map((eq) => (
                 <span
                   key={eq}
-                  className="rounded-lg bg-[#EAF4FC] px-2 py-0.5 text-[11px] font-semibold text-[#4A6583]"
+                  className="rounded-lg bg-[#EAF4FC] px-2 py-0.5 text-[10.5px] font-semibold text-[#4A6583]"
                 >
                   {eq}
                 </span>
@@ -283,7 +312,7 @@ export default function HomeTab({
 
             <div className="mt-3.5 flex items-center justify-between gap-3">
               <span className="text-[12px] font-semibold text-[#4A6583] tabular-nums">
-                병렬 타임라인 {doneSteps}/{totalSteps} 완료
+                요리 {doneDishes}/{sessionRecipes.length}종 완료
               </span>
               <button
                 id="open-cooking-guide-btn"
@@ -291,7 +320,7 @@ export default function HomeTab({
                 onClick={() => onOpenCookingModal(session)}
                 className="tap-scale inline-flex items-center gap-1 rounded-xl bg-[#F58A38] px-3.5 py-2 text-[12.5px] font-bold text-white shadow-sm hover:bg-[#E57B2B]"
               >
-                <span>자세히 보기</span>
+                <span>요리별 레시피 보기</span>
                 <ChevronRight className="h-4 w-4" />
               </button>
             </div>
